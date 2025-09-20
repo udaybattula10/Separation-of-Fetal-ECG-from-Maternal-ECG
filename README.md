@@ -1,4 +1,4 @@
-# Separating Fetal Heartbeats from Maternal ECG
+# Separating Fetal Heartbeats from Maternal ECG.
 
 ## Project Overview
 This project focuses on the development of a robust signal processing approach to effectively isolate fetal ECG (fECG) signals from maternal ECG (mECG) signals, obtained from publicly available datasets. The methodology involves multiple stages, including data acquisition, preprocessing, maternal ECG identification, fetal ECG extraction, time-frequency analysis, and fetal ECG enhancement.
